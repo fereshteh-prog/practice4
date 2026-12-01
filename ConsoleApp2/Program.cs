@@ -1,5 +1,5 @@
-﻿try
-{
+﻿// mohasebeye hoghoghe afrad be sorate maliyat pelekani
+
 Console.Clear();
 Console.Write("saatekar: ");
 var saateKar = Convert.ToDouble(Console.ReadLine());
@@ -9,21 +9,17 @@ var hoghoghedaryafti = hoghogheKhales - maliyat;
 Console.WriteLine(@$"hoghoghekhales: {hoghogheKhales} dollar
 maliyat: {maliyat} dollar
 hoghoghe daryafti: {hoghoghedaryafti} dollar");
-}
-catch(FormatException)
-{
-    Console.WriteLine("faghat adad vared konid");
-}
-catch(OverflowException)
-{
-    Console.WriteLine("in time kari sahih nist!");
-}
-catch
-{
-    Console.WriteLine("🤦‍♀️not found🤦‍♀️");
-}
 Console.ForegroundColor=ConsoleColor.Yellow;
-finally
-{
-    Console.WriteLine("barname khub pish raft");
-}
+if(hoghogheKhales<100 )
+    {
+        maliyat=0;
+    }
+if(hoghogheKhales<200 )
+    {
+        maliyat =0.05;
+    }
+    if(hoghogheKhales>200 )
+    {
+        maliyat=0.09;
+    }
+
