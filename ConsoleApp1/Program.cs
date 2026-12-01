@@ -17,4 +17,6 @@ if(number3>=Max)
 {
     Max=number3;
 }
+Console.Beep(100,1000);
+Console.Beep(100,2000);
 Console.WriteLine("biggest number is: " +Max);
