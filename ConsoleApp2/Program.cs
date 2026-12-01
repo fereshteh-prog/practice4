@@ -10,7 +10,7 @@ Console.WriteLine(@$"hoghoghekhales: {hoghogheKhales} dollar
 maliyat: {maliyat} dollar
 hoghoghe daryafti: {hoghoghedaryafti} dollar");
 Console.ForegroundColor=ConsoleColor.Yellow;
-if(hoghogheKhales<100 )
+if(hoghogheKhales<=100 )
     {
         maliyat=0;
     }
